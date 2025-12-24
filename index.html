@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ml">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Online Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+
+  
+    <!-- Skip link for accessibility -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-bar">
+        <a class="brand" href="/">
+          <img src="image copy.png" style="width: 100px; height: 80px; border-radius: 100%;" alt="">
+          <span class="brand-text">MyStore</span>
+        </a>
+
+        <!-- Search -->
+        <form class="search" role="search" aria-label="Site search">
+          <label for="q" class="visually-hidden">Search products</label>
+          <input id="q" name="q" type="search" placeholder="Search products…" />
+          <button type="submit" class="btn">Search</button>
+        </form>
+
+        <!-- Nav / actions -->
+        <nav class="actions" aria-label="User actions">
+          <a href="https://www.flipkart.com/account/login?ret=/" class="link">Login</a>
+          <a href="https://app.squareup.com/login?lang_code=en-us" class="link">Sign up</a>
+          <a href="#" class="cart-btn" aria-label="View cart">
+            <span aria-hidden="true">🛒</span>
+            <span class="cart-count" aria-label="Items in cart">0</span>
+          </a>
+        </nav>
+
+        <!-- Mobile menu toggle -->
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Toggle menu</span>
+        </button>
+      </div>
+
+      <!-- Categories -->
+      <nav id="site-nav" class="site-nav" aria-label="Categories">
+        <ul class="nav-list container">
+          <li><a href="#" class="nav-link is-active">All</a></li>
+          <li><a href="https://www.maxfashion.in/in/en/department/maxmen" class="nav-link">Men</a></li>
+          <li><a href="#" class="nav-link">Women</a></li>
+          <li><a href="https://www.maxfashion.in/in/en/department/maxkids" class="nav-link">Kids</a></li>
+          <li><a href="https://www.maxfashion.in/in/en/SHOP-Max-Beige-Women-Textured-Belt-For-Women/p/1000015186242-Black-BLACK" class="nav-link">Accessories</a></li>
+          <li><a href="https://www.flipkart.com/offers-store" class="nav-link">Sale</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Promo / hero -->
+      <section class="hero" aria-label="Promotion">
+        <div class="container hero-content" style="background-image: url(image.png); background-size: cover; width: 100%;">
+          <h1 style="color: white;"> Fresh styles, fair prices</h1>
+          <p style="color: white;">Free shipping on orders above ₹999. New arrivals every week.</p>
+          <a href="#" class="btn btn-primary">Shop new arrivals</a>
+        </div>
+      </section>
+
+      <!-- Filters -->
+      <section class="filters container" aria-label="Filters">
+        <div class="filter-group">
+          <label for="sort">Sort by</label>
+          <select id="sort" name="sort">
+            <option value="popular">Popular</option>
+            <option value="new">Newest</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="price">Price</label>
+          <select id="price" name="price">
+            <option value="all">All</option>
+            <option value="0-999">₹0–₹999</option>
+            <option value="1000-2999">₹1000–₹2999</option>
+            <option value="3000+">₹3000+</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="color">Color</label>
+          <select id="color" name="color">
+            <option value="all">All</option>
+            <option value="black">Black</option>
+            <option value="white">White</option>
+            <option value="blue">Blue</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Product grid -->
+      <section class="container products" aria-label="Product list">
+        <h2 class="sr-only">Products</h2>
+        <div class="grid">
+          <!-- Product card -->
+          <article class="card">
+            <a href="#" class="card-media">
+              <img src="image copy 2.png" alt="Classic white sneakers" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <h3 class="card-title">Classic Sneakers</h3>
+              <p class="card-price">₹1,899</p>
+              <p class="card-desc">Breathable, lightweight, everyday comfort.</p>
+              <div class="card-actions">
+                <button class="btn btn-outline">Wishlist</button>
+                <button class="btn btn-primary">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <a href="#" class="card-media">
+              <img src="image copy 3.png" alt="Navy cotton t-shirt" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <h3 class="card-title">Cotton T‑Shirt</h3>
+              <p class="card-price">₹799</p>
+              <p class="card-desc">100% cotton, relaxed fit.</p>
+              <div class="card-actions">
+                <button class="btn btn-outline">Wishlist</button>
+                <button class="btn btn-primary">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <a href="#" class="card-media">
+              <img src="image copy 4.png" alt="Leather wallet in brown" loading="lazy" />
+            </a>
+            <div class="card-body">
+              <h3 class="card-title">Leather Wallet</h3>
+              <p class="card-price">₹1,299</p>
+              <p class="card-desc">Minimal design, durable stitching.</p>
+              <div class="card-actions">
+                <button class="btn btn-outline">Wishlist</button>
+                <button class="btn btn-primary">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Add more cards as needed -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <section>
+          <h3>About</h3>
+          <p>Quality apparel and accessories crafted for everyday life.</p>
+        </section>
+
+        <section>
+          <h3>Help</h3>
+          <ul class="footer-links">
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="newsletter-title">
+          <h3 id="newsletter-title">Newsletter</h3>
+          <form class="newsletter">
+            <label for="email" class="visually-hidden">Email</label>
+            <input id="email" type="email" placeholder="Your email" />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+        </section>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2025 MyStore. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
